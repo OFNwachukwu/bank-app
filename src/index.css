@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background : linear-gradient(135deg, #01082c 0%, #01061d 50%, #06052a 100%);
+    color:#ccc;
+    /* height: 100vh; */
+}
+.app{
+    padding: 100px 15%;
+}
+
+.top{
+    position: relative;
+}
+.glow,  .glow-secondary{
+     position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.glow{
+width: 60vmin;
+height: 60vmin;
+background: radial-gradient(
+    circle at 30% 30%,
+    rgba(70, 23, 226, 0.6),
+    rgba(11, 90, 193, 0.15) 60%,
+    rgba(46, 36, 234, 0) 70%
+);
+filter: blur(45px);
+opacity: 0.8;}
+
+.glow-secondary{
+    width: 40vmin;
+    height: 40vmin;
+    top: 20vmin;
+    left: 50vmin;
+    background: radial-gradient(
+        circle at 70% 70%,
+    rgba(70, 23, 226, 0.6),
+    rgba(11, 90, 193, 0.15) 60%,
+    rgba(46, 36, 234, 0) 70%
+    );
+    filter: blur(30px);
+    opacity: 0.6;
+    left: 70%;
+    top: 400px;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 3fr ;
+    gap: 10px;
+}
+.container .sidebar{
+    background-color: tomato;
+}
+
+.container .sidebar {
+        background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    height: fit-content;
+    position: sticky;
+    top: 50px;
+}
+
+.container .sidebar h2{
+    font-size: 10px;
+}
+
+.container .sidebar form{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+}
+
+.container .sidebar form h3{
+    margin-bottom: 3px;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.container .sidebar form input{
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.container .sidebar form textarea{
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    resize: none;
+    height: 100px;
+    outline: none;
+}
+
+.container .sidebar form button{
+    padding: 10px;
+    border: none;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+.clear-btn{
+    background-color: rgba(210, 8, 11, 0.691);
+    padding: 8px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+.container .main{
+    background:rgba(225, 225, 225, 0.06) ;
+    border-radius: 12px;
+    padding: 35px;
+}
+.container .main .main-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.container .main .main-header .balance p{
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #aaa;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.container .main .main-header .balance h1{
+    font-size: 42px;
+}
+.transactions{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.transactions .transaction-box{
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.transactions .transaction-box h2{
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+.deposit{
+    color: #4caf50;
+}
+.withdrawal{
+    color: #f44336;
+}
+.no-transaction{
+    color: #777;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.no-transaction span{
+    font-size: 100px;
+}
